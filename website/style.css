@@ -1,0 +1,252 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff8f5; /* subtle warm background */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #f6c1c1; /* pastel pink */
+    color: #333;
+    padding: 20px 0;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #5a3e36; /* deep brown for elegance */
+}
+
+header nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+header nav a {
+    margin: 0 15px;
+    font-weight: 600;
+    color: #5a3e36;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #f8b400;
+}
+
+/* Home Section */
+.home-section {
+    background: linear-gradient(rgba(255, 240, 235, 0.7), rgba(255, 240, 235, 0.7)), 
+                url('https://images.unsplash.com/photo-1616627980132-f2a8f4c2a3e5?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+    color: #5a3e36;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.home-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.home-section p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background-color: #f6c1c1;
+    color: #5a3e36;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #f8b400;
+    color: #fff;
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #fff0f5; /* pastel lavender */
+}
+
+.about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #5a3e36;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Products Section */
+.products-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #fff8e7; /* soft cream */
+}
+
+.products-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #5a3e36;
+}
+
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.product {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product h3 {
+    margin-bottom: 10px;
+    color: #5a3e36;
+}
+
+.product p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product button {
+    background-color: #f6c1c1;
+    color: #5a3e36;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product button:hover {
+    background-color: #f8b400;
+    color: #fff;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #e7f5ff; /* soft pastel blue */
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #5a3e36;
+}
+
+.contact-section p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.contact-section form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-section input,
+.contact-section textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-section button {
+    padding: 12px;
+    border: none;
+    background-color: #f6c1c1;
+    color: #5a3e36;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-section button:hover {
+    background-color: #f8b400;
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background-color: #5a3e36;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .home-section h2 {
+        font-size: 2rem;
+    }
+
+    header nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .products-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}

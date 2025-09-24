@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sailaja's Scented Candles - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sailaja's Scented Candles</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="products.html" id="cart-link">Cart (0)</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-section">
+        <div class="container">
+            <h2>Our Candles</h2>
+            <div class="products-grid">
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1616627980132-f2a8f4c2a3e5?auto=format&fit=crop&w=400&q=80" alt="Lavender Candle">
+                    <h3>Lavender Candle</h3>
+                    <p>$15</p>
+                    <button onclick="addToCart('Lavender Candle', 15)">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1620143671625-b2ffdcf30d60?auto=format&fit=crop&w=400&q=80" alt="Vanilla Candle">
+                    <h3>Vanilla Candle</h3>
+                    <p>$18</p>
+                    <button onclick="addToCart('Vanilla Candle', 18)">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1589571894960-20bbe2828e64?auto=format&fit=crop&w=400&q=80" alt="Rose Candle">
+                    <h3>Rose Candle</h3>
+                    <p>$20</p>
+                    <button onclick="addToCart('Rose Candle', 20)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Sailaja's Scented Candles. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
